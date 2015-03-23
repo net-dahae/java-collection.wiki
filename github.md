@@ -63,6 +63,6 @@ pull
 
 eclipse와 github 연동
 - windows -> show view -> Git -> git repository, git staging.
-  import -> git -> Projects from Git -> Clone URI -> github repository에서 uri 복사해 와서 붙여넣기
-  프로젝트 우클릭 -> Team -> Share project
-  프로젝트가 공유되면 이클립스에서 github로 add, commit, push, fetch, pull 이 모두 가능하다.
+- import -> git -> Projects from Git -> Clone URI -> github repository에서 uri 복사해 와서 붙여넣기
+- 프로젝트 우클릭 -> Team -> Share project
+- 프로젝트가 공유되면 이클립스에서 github로 add, commit, push, fetch, pull 이 모두 가능하다.
