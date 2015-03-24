@@ -1,5 +1,5 @@
 Organizations
-- Organihttp://m.blog.naver.com/jbin_k/130137461206ation을 만들고 운영 함으로써 하나의 project를 다른 사람들과 협업 할 수 있다. 
+- Organization을 만들고 운영 함으로써 하나의 project를 다른 사람들과 협업 할 수 있다. 
 
 
 Create a Repository
