@@ -1,5 +1,5 @@
 Organizations
-- Organization을 만들고 운영 함으로써 하나의 project를 다른 사람들과 협업 할 수 있다. 
+- Organihttp://m.blog.naver.com/jbin_k/130137461206ation을 만들고 운영 함으로써 하나의 project를 다른 사람들과 협업 할 수 있다. 
 
 
 Create a Repository
@@ -69,3 +69,5 @@ eclipse와 github 연동
 
 
 정리가 잘 되어있는 사이트 : https://nolboo.github.io/blog/2013/10/06/github-for-beginner/
+                       http://m.blog.naver.com/jbin_k/130137461206
+                       
